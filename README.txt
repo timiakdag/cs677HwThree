@@ -1,0 +1,1 @@
+This is a exploration of pandas, numpy and matplotlib.  There is more analysis of the two types of stocks
